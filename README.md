@@ -115,13 +115,6 @@ The primary objective is to make historical cyclone data easier to understand th
 
 Instead of examining individual cyclone records in isolation, users can explore multiple cyclone seasons, compare historical tracks and identify patterns in cyclone formation and movement across the North Indian Ocean.
 
-## ⚠️ Disclaimer
-
-This project is developed for educational, research and historical data visualization purposes.
-
-Historical cyclone tracks do not represent current weather conditions or future cyclone predictions.
-
----
 
 **Developed as an Oceanographic Data Visualization Project.**
 
