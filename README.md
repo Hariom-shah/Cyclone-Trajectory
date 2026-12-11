@@ -51,7 +51,7 @@ Explore historical cyclone activity through:
 - Responsive layout for different screen sizes.
 - Keyboard shortcuts for convenient navigation.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **HTML5** – Application structure.
 - **CSS3** – Styling and responsive interface.
@@ -71,7 +71,7 @@ The atlas uses historical tropical cyclone best-track observations supplied from
 
 The application is intended for historical exploration and educational analysis, not real-time cyclone forecasting.
 
-## 💻 How to Run Locally
+##  How to Run Locally
 
 No installation or build process is required.
 
@@ -87,7 +87,7 @@ No installation or build process is required.
 
 That's it! The atlas runs directly in your browser.
 
-## ⌨️ Keyboard Shortcuts
+##  Keyboard Shortcuts
 
 | Key | Function |
 |---|---|
