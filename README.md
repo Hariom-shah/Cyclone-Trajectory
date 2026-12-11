@@ -1,4 +1,4 @@
-# 🌊 North Indian Ocean Cyclone Atlas
+#  North Indian Ocean Cyclone Atlas
 
 An interactive visualization platform for exploring historical tropical cyclone tracks across the **Bay of Bengal and Arabian Sea**.
 
@@ -6,11 +6,11 @@ The project transforms historical cyclone best-track observations into an intera
 
 
 
-## 🚀 Live Demo
+##  Live Demo
 
 🌐 **[Open Tropical Cyclone Atlas](https://hariom-shah.github.io/Cyclone-Trajectory/)**
 
-## ✨ Features
+##  Features
 
 ### 1. Interactive Cyclone Map
 - Visualizes historical cyclone tracks across the North Indian Ocean.
@@ -59,7 +59,7 @@ Explore historical cyclone activity through:
 - **D3.js (v7)** – Data visualization and chart rendering.
 - **SVG** – Rendering cyclone tracks and map graphics.
 
-## 📊 Data Source
+##  Data Source
 
 The atlas uses historical tropical cyclone best-track observations supplied from India Meteorological Department (IMD) data.
 
@@ -98,7 +98,7 @@ That's it! The atlas runs directly in your browser.
 | T | Switch theme |
 | Esc | Clear selection / Exit replay |
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 Cyclone-Atlas/
@@ -109,7 +109,7 @@ Cyclone-Atlas/
 
 The project is packaged as a standalone HTML application.
 
-## 🎯 Project Objective
+##  Project Objective
 
 The primary objective is to make historical cyclone data easier to understand through interactive geographical visualization.
 
