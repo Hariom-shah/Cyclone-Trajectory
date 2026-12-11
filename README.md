@@ -4,7 +4,7 @@ An interactive visualization platform for exploring historical tropical cyclone 
 
 The project transforms historical cyclone best-track observations into an interactive map-based research atlas, allowing users to explore cyclone movement, compare different seasons, analyze storm intensity and understand historical patterns.
 
-## 🚀 Live Demo
+
 
 ## 🚀 Live Demo
 
