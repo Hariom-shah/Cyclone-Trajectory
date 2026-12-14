@@ -83,7 +83,7 @@ No installation or build process is required.
 
 2. Open the project folder.
 
-3. Open `Cyclone_Atlas_Custom_Year_Comparison.html` in Google Chrome, Firefox or another modern browser.
+3. Open `index.html` in Google Chrome, Firefox or another modern browser.
 
 That's it! The atlas runs directly in your browser.
 
@@ -103,7 +103,7 @@ That's it! The atlas runs directly in your browser.
 ```text
 Cyclone-Atlas/
 │
-├── Cyclone_Atlas_Custom_Year_Comparison.html
+├── index.html
 └── README.md
 ```
 
