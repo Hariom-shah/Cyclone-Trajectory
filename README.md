@@ -78,7 +78,7 @@ No installation or build process is required.
 1. Download or clone this repository:
 
    ```bash
-   git clone https://github.com/Hariom-shah/Cclone-Trajectory.git
+   git clone https://github.com/Hariom-shah/Cyclone-Trajectory.git
    ```
 
 2. Open the project folder.
